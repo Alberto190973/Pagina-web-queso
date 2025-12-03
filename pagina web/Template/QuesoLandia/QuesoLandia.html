@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+    <link rel="stylesheet" href="../style.css">
+    <head>
+        <title>QuesoLandia</title>
+        <link rel="stylesheet" href="../style.css">
+        <div class="header-container">
+            <div class="logo-section">
+                <img class="logo special" src="../Queso_pixelart.png" alt="logo">
+            </div>
+            <div class="title-section">
+                <h1>QuesoLandia</h1>
+            </div>
+        </div>
+        <header>
+            <nav>
+                <div class="buttons">
+                    <button onclick="window.location.href='../index.html'">Volver al inicio</button>
+                </div>
+            </nav>
+        </header>
+        <body>
+            <h2>Bienvenido a QuesoLandia!</h2>
+            <p>Explora nuestro mundo lleno de quesos deliciosos y datos interesantes sobre este maravilloso alimento. ¿Estás listo para sumergirte en la aventura del queso?</p>
+            <nav>
+                <button class="buttons" onclick="openCheeseWorld()">Explorar QuesoLandia</button>
+            </nav>
+            <script>
+                function openCheeseWorld() {
+                    alert("¡Bienvenido a QuesoLandia! Prepárate para una experiencia llena de sabor y diversión quesera.");
+                    fetch('https://example.com/quesolandia')
+                        .then(response => response.json())
+                        .then(data => {
+                            console.log('Datos de QuesoLandia:', data)
+                            .catch(error => {
+                                console.error('Error al cargar QuesoLandia:', error);                            
+                            })
+                        })
+                }
+            </script>
+        </body>
+    <footer>
+        <p>&copy; 2024 Queso. Todos los derechos reservados.</p>
+    </footer>
+    </head>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+    <link rel="stylesheet" href="../style.css">
+    <head>
+        <title>Datos curiosos</title>
+        <link rel="stylesheet" href="../style.css">
+        <div class="header-container">
+            <div class="logo-section">
+                <img class="logo special" src="../Queso_pixelart.png">
+            </div>
+            <div class="title-section">
+                <h1>Datos curiosos</h1>
+            </div>            
+        </div>
+        <header>
+            <nav>
+                <div class="buttons">
+                    <button onclick="window.location.href='../index.html'">Volver al inicio</button>
+                </div>
+            </nav>
+                        <div class="dialogp">
+                <div class="grid">
+  <div class="card" onclick="selectCard(this)">
+    <img src="../cheese1.png" alt="Noticia 1">
+    <h3>El Queso Beneficioso</h3>
+    <p>cacacacaacaccaacacc</p>
+  </div>
+
+  <div class="card" onclick="selectCard(this)">
+    <img src="../cheese2.png">
+    <h3>Queso Fresco</h3>
+    <p>CACA</p>
+  </div>
+
+  <div class="card" onclick="selectCard(this)">
+    <img src="../cheese3.png">
+    <h3>Quessadillas</h3>
+    <p>Popo</p>
+  </div>
+</div>
+
+<script>
+  function selectCard(card) {
+    document.querySelectorAll('.card').forEach(c => c.classList.remove('selected'));
+    card.classList.add('selected');
+  }
+</script>
+        </header>
+</html>

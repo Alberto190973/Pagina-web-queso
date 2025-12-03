@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<link rel="stylesheet" href="style.css">
+<head>
+    <title>Queso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+      
+        <div class="header-continer">
+            <div class="logo-section">
+                <img class="logo special" src="Queso_pixelart.png" alt="Logo">
+            </div>
+            <div class="title-section">
+                <h1> Queso</h1>
+            </div>
+        </div>
+        <header>
+        <nav>
+            <div class="buttons">
+                <button onclick="window.location.href='About/About.html'">Acerca de nosotros</button>
+                <button onclick="window.location.href='Contact/Contact.html'">Contactos</button>
+                <button onclick="window.location.href='News/News.html'">Noticias</button>
+                <button onclick="window.location.href='Facts/Facts.html'">Datos curiosos</button>
+            </div>  
+        </nav>
+        <details class="Queso_images">
+        <summary>Fotos</summary>
+            <div class="content">
+                            <div class="dialogp">
+                <div class="grid">
+  <div class="card index" onclick="selectCard(this)">
+    <img src="cheese1.png" alt="Imagen">
+  </div>
+
+  <div class="card index" onclick="selectCard(this)">
+    <img src="cheese2.png">
+  </div>
+  <div class="card index" onclick="selectCard(this)">
+    <img src="cheese3.png">
+</div>
+
+<script>
+  function selectCard(card) {
+    document.querySelectorAll('.card').forEach(c => c.classList.remove('selected'));
+    card.classList.add('selected');
+  }
+</script>
+            </div>
+        </details>
+        <details class="Queso_facts">
+            <summary>Datos curiosos</summary>
+            <div class="content">
+                <h3>Datos</h3>
+                <ul>
+                    <li>El queso es uno de los alimentos más antiguos del mundo, con evidencia de su prodicción que se remonta a más de 7,000 años.</li>
+                    <li>Existen más de 1,800 tipos diferentes de queso ne todod el mundo.</li>
+                </ul>
+            </div>
+        </details>
+        </header>
+        <h1>QuesoLandia</h1>
+        <h2> Bienvenido a QuesoLandia!</h2>
+        <p> Explora nuestro sitio web para descubrir todo sobre el maravilloso mundo de el queso!</p>
+        <nav>
+            <button onclick="window.location.href='QuesoLandia/QuesoLandia.html'">Ir a QuesoLandia</button>
+        </nav>
+    <h2> Disfruta tu visita a QuesoLandia!</h2>
+    <footer>
+        <p>&copy; 2024 Queso. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

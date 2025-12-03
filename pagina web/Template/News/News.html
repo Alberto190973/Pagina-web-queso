@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+    <link rel="stylesheet" href="../style.css">
+    <head>
+        <title>Noticias</title>
+        <link rel="stylesheet" href="../style.css">
+        <div class="header-container">
+            <div class="logo-section">
+                <img class="logo special" src="../Queso_pixelart.png" alt="Logo">
+            </div>
+            <div class="title-section">
+                <h1>Noticias</h1>
+            </div>
+        </div>
+        <header>
+            <nav>
+                <div class="buttons">
+                    <button onclick="window.location.href='../index.html'">Volver al inicio</button>
+                </div>
+            </nav>
+
+        <body>
+            <h2>Últimas noticias del queso!</h2>
+            <p>Mantente al día con las últimas novedades y eventos relacionados con el mundo de el queso.</p>
+            <div class="dialogp">
+                <div class="grid">
+  <div class="card" onclick="selectCard(this)">
+    <img src="../cheese1.png" alt="Noticia 1">
+    <h3>Nuevo tipo de queso descubierto</h3>
+    <p>Un equipo de científicos ha descubierto un nuevo tipo de queso en una remota región de Francia. Este queso tiene un sabor único y una textura cremosa que ha cautivado a los expertos en gastronomía.</p>
+  </div>
+
+  <div class="card" onclick="selectCard(this)">
+    <img src="../cheese2.png">
+    <h3>Festival anual del queso</h3>
+    <p>El festival anual del queso se llevará a cabo el próximo mes en Suiza. Habrá degustaciones, concursos y talleres para los amantes del queso de todo el mundo.</p>
+  </div>
+
+  <div class="card" onclick="selectCard(this)">
+    <img src="../cheese3.png">
+    <h3>Próxima apertura de museo del queso</h3>
+    <p>Se inaugurará un nuevo museo dedicado exclusivamente al queso en Italia. el museo contará con exhibiciones interactivas, degustaciones y una tienda de quesos.</p>
+  </div>
+</div>
+
+<script>
+  function selectCard(card) {
+    document.querySelectorAll('.card').forEach(c => c.classList.remove('selected'));
+    card.classList.add('selected');
+  }
+</script>
+            </div>
+            <nav>
+                <button onclick="window.location.href='../index.html'">Volver al inicio</button>
+                <button onclick="window.location.href='../Contact/Contact.html'">Contactos</button>
+            </nav>
+        </header>
+            <article>
+                <h3>¿Tienes alguna noticia sobre el queso?</h3>
+                <p>Si tienes alguna noticia interesante sobre el queso que te gustaria compartir con nosotros, no dudes en ponerte en contacto a través de nuestra página de contactos.</p>
+            </article>
+        </body>
+        <footer>
+            <p>&copy; 2024 Queso. Todos los derechos reservados.</p>
+        </footer>
+    </head>
+</html>
